@@ -24,9 +24,22 @@ This documentation is a step by step guide on accessing the datasets on MISLAND 
 
 ![image](https://user-images.githubusercontent.com/17202924/177569231-119fc527-d0f9-45b6-a020-c0a6bebab31b.png)
 
+6. Clear all filters to display all raster datasets using the clear filters option.
 
+![image](https://user-images.githubusercontent.com/17202924/177569850-9a89eb66-fb90-48fe-8592-f44711722643.png)
 
-![image](https://user-images.githubusercontent.com/17202924/177561480-5a6ae7a4-9cc5-476d-89bf-ce8ddf7b33df.png)
+7. You can view the datails of the raster file by clicking on the raster name.
+
+![image](https://user-images.githubusercontent.com/17202924/177570620-3c7fc7b6-83cd-4baa-87b8-466af6bd2c09.png)
+
+![image](https://user-images.githubusercontent.com/17202924/177574120-80fa8e6b-2281-49cc-87a8-504ba725ae8f.png)
+
+8 To download a raster file, click on the rasterfile as shown below.
+
+![image](https://user-images.githubusercontent.com/17202924/177574501-a6955aae-7fa0-4cef-93d4-7531ce5020ec.png)
+
+or
+
 ![image](https://user-images.githubusercontent.com/17202924/177562227-f10e10ef-a04a-47d1-98fa-ea0b3251aff1.png)
 
 
